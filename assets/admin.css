@@ -1,0 +1,26 @@
+.bakeout .bakeout-sub { font-size: 14px; font-weight: 400; color: #50575e; margin-left: 6px; }
+.bakeout-intro { max-width: 760px; }
+.bakeout-theme-note { max-width: 760px; }
+.bakeout-scan-form { margin: 16px 0; }
+.bakeout-progress { margin-left: 8px; color: #50575e; }
+.bakeout-summary { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; }
+.bakeout-stat { background: #fff; border: 1px solid #dcdcde; border-radius: 4px; padding: 12px 16px; min-width: 150px; }
+.bakeout-stat-value { display: block; font-size: 24px; font-weight: 600; line-height: 1.3; }
+.bakeout-stat-label { color: #50575e; }
+.bakeout-lines { list-style: disc; margin-left: 20px; max-width: 760px; }
+.bakeout-posts td, .bakeout-elements td { vertical-align: middle; }
+.bakeout-actions { white-space: nowrap; }
+.bakeout-inline { display: inline; }
+.bakeout-flag { display: inline-block; background: #fcf0e3; color: #8a4b00; border-radius: 3px; padding: 0 6px; font-size: 12px; }
+.bakeout-ok { color: #007017; font-weight: 600; }
+.bakeout-muted { color: #646970; }
+.bakeout-preview-bar { display: flex; align-items: center; gap: 16px; margin: 12px 0; }
+.bakeout-report { background: #fff; border: 1px solid #dcdcde; border-radius: 4px; padding: 4px 16px; max-width: 980px; }
+.bakeout-frames { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
+.bakeout-frames figure { margin: 0; }
+.bakeout-frames .bakeout-wide { grid-column: 1 / -1; }
+.bakeout-frames figcaption { font-weight: 600; margin-bottom: 4px; }
+.bakeout-frames iframe { width: 100%; height: 70vh; border: 1px solid #c3c4c7; background: #fff; }
+.bakeout-markup { margin-top: 16px; }
+.bakeout-markup textarea { width: 100%; font-family: Menlo, Consolas, monospace; font-size: 12px; }
+@media (max-width: 960px) { .bakeout-frames { grid-template-columns: 1fr; } }
